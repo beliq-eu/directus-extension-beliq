@@ -72,6 +72,9 @@
     "@directus/composables": {
       "nanoid": "^5.1.16",
       "axios": "^1.20.0"
+    },
+    "@directus/extensions-sdk": {
+      "vite": "8.1.7"
     }
   },
   "devDependencies": {
