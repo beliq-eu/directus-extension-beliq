@@ -99,7 +99,7 @@ export default defineOperationApp({
         width: 'half',
         interface: 'select-dropdown',
         options: { choices: STANDARD_CHOICES },
-        note: 'Target e-invoice standard. FatturaPA, Facturae, e-SLOG and KSeF FA(3) are Schema-checked: structure only, no business rules. KSeF FA(3) covers ordinary VAT invoices in PLN between Polish parties, at VAT rates 23, 22, 8, 7 and 5; docs.beliq.eu/format-reference/poland states the full scope. beliq does not operate KSeF submission.',
+        note: 'Target e-invoice standard. How deep beliq checks each one: GET https://api.beliq.eu/v1/rulesets lists its badge. KSeF FA(3) covers ordinary VAT invoices in PLN between Polish parties, at VAT rates 23, 22, 8, 7 and 5; docs.beliq.eu/format-reference/poland states the full scope. beliq does not operate KSeF submission.',
         ...onlyWhen({ operation: { _eq: 'generate' } }),
       },
       schema: { default_value: 'xrechnung' },
