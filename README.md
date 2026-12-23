@@ -57,12 +57,7 @@ When the operation fails in a blocking flow, Directus refuses the save with the 
 
 ## Format coverage
 
-The Standard dropdown of **Generate** carries every standard `POST /v1/generate` accepts. `GET https://api.beliq.eu/v1/rulesets` publishes each format with a badge saying how deep its check goes:
-
-- **Authority-checked** (the authority's own rules): XRechnung, ZUGFeRD, Factur-X, Peppol BIS and NLCIUS.
-- **Schema-checked** (structure only, no business rules): FatturaPA, Facturae, e-SLOG and KSeF FA(3). Their authority publishes no machine-readable business rules.
-
-One profile sits below its standard's badge: Romania RO_CIUS, a profile of Peppol BIS, is **Community-checked** (real business rules from an independent pack, not the authority's own). The [Romania reference](https://docs.beliq.eu/format-reference/romania/) says why.
+The Standard dropdown of **Generate** carries every standard `POST /v1/generate` accepts. How deep beliq's check goes differs by format, and this extension types no badge: [`GET https://api.beliq.eu/v1/rulesets`](https://docs.beliq.eu/api-reference/rulesets/) (no API key needed) lists the rule pack, version and badge of each format beliq offers, and [How verification works](https://docs.beliq.eu/compliance/how-verification-works/) explains each badge. A profile can be checked less deeply than its standard, as the [Romania reference](https://docs.beliq.eu/format-reference/romania/) explains for RO_CIUS.
 
 KSeF FA(3) generation covers ordinary VAT invoices in PLN between Polish parties, at VAT rates 23, 22, 8, 7 and 5. The [Poland KSeF FA(3) reference](https://docs.beliq.eu/format-reference/poland/) states the full scope.
 
